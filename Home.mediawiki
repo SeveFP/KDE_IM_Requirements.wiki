@@ -1,0 +1,203 @@
+{| class="wikitable" border="1"
+|-
+! Requirement
+! XMPP
+! Description
+|-
+| FOSS server
+| 
+| 
+|-
+| Can self-host
+| 
+| 
+|-
+| FOSS Clients
+| 
+| 
+|-
+| Open API
+| 
+| 
+|-
+| Open Governance
+| 
+| 
+|-
+| No monetary cost
+| 
+| 
+|-
+| Defined protocol
+| 
+| 
+|-
+| Anonymity
+| 
+| 
+|-
+| Low bandwidth
+| 
+| 
+|-
+| Widely legal
+| 
+| 
+|-
+| Away
+| 
+| 
+|-
+| Mute
+| 
+| 
+|-
+| Channel list with search
+| 
+| 
+|-
+| IRC Bridge
+| 
+| 
+|-
+| File Sharing
+| 
+| 
+|-
+| Private channels
+| 
+| 
+|-
+| Access control
+| 
+| 
+|-
+| Channel topics
+| 
+| 
+|-
+| Permanent channels
+| 
+| 
+|-
+| Encrypted communication
+| 
+| 
+|-
+| Plasma Integration
+| 
+| 
+|-
+| Client accessibility
+| 
+| 
+|-
+| High volume performance
+| 
+| 
+|-
+| High channel count performance
+| 
+| 
+|-
+| Low client overhead
+| 
+| 
+|-
+| Federation
+| 
+| 
+|-
+| Persistant public logging
+| 
+| 
+|-
+| Firewall friendly
+| 
+| 
+|-
+| IRC-like GUI
+| 
+| 
+|-
+| Multiple accounts per app instance
+| 
+| 
+|-
+| No sign-up
+| 
+| 
+|-
+| Migration Path
+| 
+| 
+|-
+| Tor support
+| 
+| 
+|-
+| Dev system messages
+| 
+| 
+|-
+| Web client
+| 
+| 
+|-
+| Message quoting
+| 
+| 
+|-
+| Text mode client
+| 
+| 
+|-
+| Low sysadmin requirements
+| 
+| 
+|-
+| Remembers last-read position
+| 
+| 
+|-
+| Popular bridges
+| 
+| 
+|-
+| User search
+| 
+| 
+|-
+| File share search
+| 
+| 
+|-
+| Avatars
+| 
+| 
+|-
+| Mass messaging
+| 
+| 
+|-
+| Dev service bots
+| 
+| 
+|-
+| Spacious, low contrast flat ui
+| 
+| 
+|-
+| Unicode character picker
+| 
+| 
+|-
+| Broadcast messages
+| 
+| 
+|-
+| Sharable content markup
+| 
+| 
+|-
+|}
