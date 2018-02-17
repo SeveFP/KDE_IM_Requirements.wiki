@@ -118,7 +118,7 @@
 |-
 | IRC-like GUI
 | Yes
-| 
+| Client specific. Psi (https://psi-im.org), as one example.
 |-
 | Multiple accounts per app instance
 | Yes
