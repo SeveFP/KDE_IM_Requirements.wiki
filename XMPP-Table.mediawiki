@@ -58,7 +58,7 @@
 |-
 | IRC Bridge
 | Yes
-| https://biboumi.louiz.org/ and https://spectrum.im/ for instance.
+| https://github.com/moparisthebest/xmpp-ircd
 |-
 | File Sharing
 | Yes
@@ -161,8 +161,8 @@
 | 
 |-
 | Popular bridges
-| 
-| 
+| Yes
+| https://biboumi.louiz.org/ and https://spectrum.im/ for instance.
 |-
 | User search
 | 
