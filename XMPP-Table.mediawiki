@@ -110,11 +110,11 @@
 |-
 | Persistant public logging
 | Yes
-| 
+| Real life example: http://logs.xmpp.org/xsf/2018-02-02/ using https://modules.prosody.im/mod_muc_log_http.html
 |-
 | Firewall friendly
-| 
-| 
+| Yes
+| Configuration file example: https://wiki.xmpp.org/web/Tech_pages/XEP-0368
 |-
 | IRC-like GUI
 | Yes
@@ -122,7 +122,7 @@
 |-
 | Multiple accounts per app instance
 | Yes
-| Depends on the client. Psi and Gajim are able to do this.
+| Depends on the client. For example, Psi and Gajim are able to do this.
 |-
 | No sign-up
 | Yes
