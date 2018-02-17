@@ -58,7 +58,7 @@
 |-
 | IRC Bridge
 | Yes
-| https://github.com/moparisthebest/xmpp-ircd
+| https://biboumi.louiz.org/, https://github.com/moparisthebest/xmpp-ircd
 |-
 | File Sharing
 | Yes
@@ -69,7 +69,7 @@
 | 
 |-
 | Access control
-| 
+| Yes
 | 
 |-
 | Channel topics
@@ -142,11 +142,11 @@
 |-
 | Web client
 | Yes
-| http://getkaiwa.com/, https://inverse.chat/, https://movim.eu/, https://libervia.org/
+| http://getkaiwa.com/, https://inverse.chat/, https://movim.eu/, https://libervia.org/ to name some. Even for Nextcloud https://apps.nextcloud.com/apps/ojsxc
 |-
 | Message quoting
-| Yes
-| Depends on the client.
+|
+| Some clients like Conversations or Yaxim allow quotes by using the '>' character like email using https://xmpp.org/extensions/xep-0393.html#quote. 
 |-
 | Text mode client
 | Yes
@@ -162,7 +162,7 @@
 |-
 | Popular bridges
 | Yes
-| https://biboumi.louiz.org/ and https://spectrum.im/ for instance.
+| https://spectrum.im/, https://github.com/42wim/matterbridge
 |-
 | User search
 | 
