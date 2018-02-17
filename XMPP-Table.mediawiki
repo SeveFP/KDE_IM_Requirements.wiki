@@ -5,67 +5,67 @@
 ! Description
 |-
 | FOSS server
-| 
-| 
+| Yes
+| https://xmpp.org/software/servers.html
 |-
 | Can self-host
-| 
+| Yes
 | 
 |-
 | FOSS Clients
-| 
-| 
+| Yes
+| Conversations, Conversejs, Dino, Gajim, Psi, Swift, SàT, Movim, Poezio, Yaxim... To name a few. https://xmpp.org/software/clients.html This list is missing some clients though. 
 |-
 | Open API
-| 
-| 
+| Yes
+| Some libraries can be found at https://xmpp.org/software/libraries.html although it's missing some libraries like libstrophe, for instance.
 |-
 | Open Governance
-| 
-| 
+| Yes
+| https://xmpp.org/about/xmpp-standards-foundation.html
 |-
 | No monetary cost
-| 
+| Yes
 | 
 |-
 | Defined protocol
-| 
-| 
+| Yes
+| https://xmpp.org/extensions/
 |-
 | Anonymity
-| 
-| 
+| Yes
+| Broad topic. Multi-user chats can be configured for it, and also https://xmpp.org/extensions/xep-0175.html allows anonymous accounts. For example, one can join a multi-user chat without signing up for an account: https://prosody.im/chat/
 |-
 | Low bandwidth
 | 
-| 
+| https://xmpp.org/extensions/xep-0286.html
 |-
 | Widely legal
 | 
 | 
 |-
 | Away
-| 
-| 
+| Yes
+| Away, Chat, Do not disturb, Extended Away. Custom messages for each status can be set.
 |-
 | Mute
-| 
+| Yes
 | 
 |-
 | Channel list with search
-| 
+| Yes
 | 
 |-
 | IRC Bridge
-| 
-| 
+| Yes
+| https://biboumi.louiz.org/ and https://spectrum.im/ for instance.
 |-
 | File Sharing
-| 
-| 
+| Yes
+| A custom solution for uploading files to share.kde.org and sharing from it would be possible and easy with https://xmpp.org/extensions/xep-0363.html
 |-
 | Private channels
-| 
+| Yes
 | 
 |-
 | Access control
@@ -73,20 +73,20 @@
 | 
 |-
 | Channel topics
-| 
+| Yes
 | 
 |-
 | Permanent channels
-| 
+| Yes
 | 
 |-
 | Encrypted communication
-| 
+| Yes
 | 
 |-
 | Plasma Integration
 | 
-| 
+| Kaidan, Telepathy, Kopete
 |-
 | Client accessibility
 | 
@@ -105,11 +105,11 @@
 | 
 |-
 | Federation
-| 
-| 
+| Yes
+| Graphs are always cool https://network.trashserver.net/
 |-
 | Persistant public logging
-| 
+| Yes
 | 
 |-
 | Firewall friendly
@@ -117,23 +117,23 @@
 | 
 |-
 | IRC-like GUI
-| 
+| Yes
 | 
 |-
 | Multiple accounts per app instance
-| 
-| 
+| Yes
+| Depends on the client. Psi and Gajim are able to do this.
 |-
 | No sign-up
-| 
-| 
+| Yes
+| See Anonymity requirement.
 |-
 | Migration Path
 | 
 | 
 |-
 | Tor support
-| 
+| Yes
 | 
 |-
 | Dev system messages
@@ -141,20 +141,20 @@
 | 
 |-
 | Web client
-| 
-| 
+| Yes
+| http://getkaiwa.com/, https://inverse.chat/, https://movim.eu/, https://libervia.org/
 |-
 | Message quoting
-| 
-| 
+| Yes
+| Depends on the client.
 |-
 | Text mode client
-| 
-| 
+| Yes
+| https://poez.io/en/, http://www.profanity.im/, https://mcabber.com/
 |-
 | Low sysadmin requirements
-| 
-| 
+| Yes
+| Guys from https://kdetalk.net/ should be able to answer this :)
 |-
 | Remembers last-read position
 | 
@@ -173,15 +173,15 @@
 | 
 |-
 | Avatars
-| 
+| Yes
 | 
 |-
 | Mass messaging
-| 
+| Yes
 | 
 |-
 | Dev service bots
-| 
+| Yes
 | 
 |-
 | Spacious, low contrast flat ui
@@ -189,11 +189,11 @@
 | 
 |-
 | Unicode character picker
-| 
-| 
+| Yes
+| Depends on the client. Conversations, Conversejs (Inverse), Movim.
 |-
 | Broadcast messages
-| 
+| Yes
 | 
 |-
 | Sharable content markup
