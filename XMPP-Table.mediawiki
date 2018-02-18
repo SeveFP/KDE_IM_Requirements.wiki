@@ -41,8 +41,8 @@
 | https://xmpp.org/extensions/xep-0286.html
 |-
 | Widely legal
-| 
-| 
+| Yes
+|
 |-
 | Away
 | Yes
@@ -82,7 +82,7 @@
 |-
 | Encrypted communication
 | Yes
-| 
+| c2s and s2s TLS. IM Observatory: https://xmpp.net/result.php?domain=kdetalk.net&type=client E2EE: OTR (https://en.wikipedia.org/wiki/Off-the-Record_Messaging), OMEMO (https://en.wikipedia.org/wiki/OMEMO)
 |-
 | Plasma Integration
 | 
@@ -118,7 +118,7 @@
 |-
 | IRC-like GUI
 | Yes
-| Client specific. Psi (https://psi-im.org), as one example.
+| Client specific. Psi (https://psi-im.org), Poezio (https://poez.io/en/) as examples.
 |-
 | Multiple accounts per app instance
 | Yes
@@ -129,8 +129,8 @@
 | See Anonymity requirement.
 |-
 | Migration Path
-| 
-| 
+| Yes
+| An IRC Bridge and autocreation of existing KDE accounts should be doable. Tools like https://modules.prosody.im/mod_auth_ldap.html exist.
 |-
 | Tor support
 | Yes
@@ -146,7 +146,7 @@
 |-
 | Message quoting
 |
-| Some clients like Conversations or Yaxim allow quotes by using the '>' character like email using https://xmpp.org/extensions/xep-0393.html#quote. 
+| Some clients like Conversations or Yaxim allow quotes by using the '>' character like email using https://xmpp.org/extensions/xep-0393.html#quote. A specification for references is in the making.
 |-
 | Text mode client
 | Yes
@@ -165,8 +165,8 @@
 | https://spectrum.im/, https://github.com/42wim/matterbridge
 |-
 | User search
-| 
-| 
+| Yes
+| https://modules.prosody.im/mod_vjud.html
 |-
 | File share search
 | 
@@ -177,7 +177,7 @@
 | 
 |-
 | Mass messaging
-| Yes
+| 
 | 
 |-
 | Dev service bots
