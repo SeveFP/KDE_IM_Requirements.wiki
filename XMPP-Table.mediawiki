@@ -93,15 +93,15 @@
 | 
 |-
 | High volume performance
-| 
+| Yes
 | 
 |-
 | High channel count performance
-| 
+| Yes
 | 
 |-
 | Low client overhead
-| 
+| Yes
 | 
 |-
 | Federation
@@ -169,8 +169,8 @@
 | https://modules.prosody.im/mod_vjud.html
 |-
 | File share search
-| 
-| 
+| No
+| While a specification exists (https://xmpp.org/extensions/xep-0214.html) I'm not aware of any client with such a feature.
 |-
 | Avatars
 | Yes
