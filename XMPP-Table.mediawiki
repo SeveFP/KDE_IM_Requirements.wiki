@@ -86,7 +86,7 @@
 |-
 | Plasma Integration
 | 
-| Kaidan, Telepathy, Kopete
+| Kaidan, KDE Telepathy, Kopete, Psi
 |-
 | Client accessibility
 | 
