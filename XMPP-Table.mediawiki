@@ -182,7 +182,7 @@
 |-
 | Dev service bots
 | Yes
-| Riddim, iSida as examples.
+| Riddim, iSida, Errbot as examples.
 |-
 | Spacious, low contrast flat ui
 | Yes
