@@ -37,7 +37,7 @@
 | Broad topic. Multi-user chats can be configured for it, and also https://xmpp.org/extensions/xep-0175.html allows anonymous accounts. For example, one can join a multi-user chat without signing up for an account: https://prosody.im/chat/
 |-
 | Low bandwidth
-| 
+| Maybe
 | https://xmpp.org/extensions/xep-0286.html
 |-
 | Widely legal
@@ -157,8 +157,8 @@
 | Guys from https://kdetalk.net/ should be able to answer this :)
 |-
 | Remembers last-read position
-| 
-| 
+| Yes
+| Not across devices currently, but a specification is being worked on for this.
 |-
 | Popular bridges
 | Yes
