@@ -137,8 +137,8 @@
 | 
 |-
 | Dev system messages
-| 
-| 
+| Maybe
+| Not aware of any for Phabricator or Bugzilla, but https://dev.louiz.org/projects/rugamia works for Redmine.
 |-
 | Web client
 | Yes
@@ -182,7 +182,7 @@
 |-
 | Dev service bots
 | Yes
-| 
+| Riddim, iSida as examples.
 |-
 | Spacious, low contrast flat ui
 | Yes
