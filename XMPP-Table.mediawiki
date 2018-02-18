@@ -85,12 +85,12 @@
 | c2s and s2s TLS. IM Observatory: https://xmpp.net/result.php?domain=kdetalk.net&type=client E2EE: OTR (https://en.wikipedia.org/wiki/Off-the-Record_Messaging), OMEMO (https://en.wikipedia.org/wiki/OMEMO)
 |-
 | Plasma Integration
-| 
+| Yes
 | Kaidan, KDE Telepathy, Kopete, Psi
 |-
 | Client accessibility
-| 
-| 
+| Yes
+| Clients can be used with a screen reader.
 |-
 | High volume performance
 | Yes
@@ -106,7 +106,7 @@
 |-
 | Federation
 | Yes
-| Graphs are always cool https://network.trashserver.net/
+|
 |-
 | Persistant public logging
 | Yes
@@ -145,7 +145,7 @@
 | http://getkaiwa.com/, https://inverse.chat/, https://movim.eu/, https://libervia.org/ to name some. Even for Nextcloud https://apps.nextcloud.com/apps/ojsxc
 |-
 | Message quoting
-|
+| Maybe
 | Some clients like Conversations or Yaxim allow quotes by using the '>' character like email using https://xmpp.org/extensions/xep-0393.html#quote. A specification for references is in the making.
 |-
 | Text mode client
@@ -186,7 +186,7 @@
 |-
 | Spacious, low contrast flat ui
 | Yes
-| Dino (https://dino.im/), Swift (https://i.imgur.com/PsvrJcj.png)
+| Dino (https://dino.im/), Swift.im (https://i.imgur.com/PsvrJcj.png)
 |-
 | Unicode character picker
 | Yes
