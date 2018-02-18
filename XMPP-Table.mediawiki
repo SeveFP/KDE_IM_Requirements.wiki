@@ -185,8 +185,8 @@
 | 
 |-
 | Spacious, low contrast flat ui
-| 
-| 
+| Yes
+| Dino (https://dino.im/), Swift (https://i.imgur.com/PsvrJcj.png)
 |-
 | Unicode character picker
 | Yes
